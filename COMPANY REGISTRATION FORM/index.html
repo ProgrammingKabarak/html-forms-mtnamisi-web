@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Company Registration / Service Request Form</title>
+</head>
+<body>
+  <h1>Company Registration / Service Request Form</h1>
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Personal Information</legend>
+
+      <label for="fullName">Full Name</label>
+      <input type="text" id="fullName" name="fullName" required minlength="3" maxlength="50" placeholder="Enter your full name">
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" required placeholder="name@example.com">
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" required pattern="^[0-9]{10}$" placeholder="0123456789" maxlength="10">
+    </fieldset>
+
+    <fieldset>
+      <legend>Company Information</legend>
+
+      <label for="companyName">Company Name</label>
+      <input type="text" id="companyName" name="companyName" required minlength="2" maxlength="100" placeholder="Your company name">
+
+      <label for="companyWebsite">Company Website</label>
+      <input type="url" id="companyWebsite" name="companyWebsite" required placeholder="https://example.com">
+
+      <label for="companySize">Company Size</label>
+      <select id="companySize" name="companySize" required>
+        <option value="">Select size</option>
+        <option value="1-10">1-10 employees</option>
+        <option value="11-50">11-50 employees</option>
+        <option value="51-200">51-200 employees</option>
+        <option value="201-500">201-500 employees</option>
+        <option value="500+">500+ employees</option>
+      </select>
+
+      <label for="industry">Industry</label>
+      <input type="text" id="industry" name="industry" required minlength="3" maxlength="50" placeholder="E.g. Technology">
+    </fieldset>
+
+    <fieldset>
+      <legend>Service Request</legend>
+
+      <p>Service Type</p>
+      <label><input type="radio" name="serviceType" value="webDevelopment" required> Web Development</label>
+      <label><input type="radio" name="serviceType" value="marketing"> Marketing</label>
+      <label><input type="radio" name="serviceType" value="consulting"> Consulting</label>
+
+      <p>Preferred Contact Method</p>
+      <label><input type="checkbox" name="contactMethod" value="email"> Email</label>
+      <label><input type="checkbox" name="contactMethod" value="phone"> Phone</label>
+      <label><input type="checkbox" name="contactMethod" value="video"> Video Call</label>
+
+      <label for="appointmentDate">Appointment Date</label>
+      <input type="date" id="appointmentDate" name="appointmentDate" required>
+
+      <label for="appointmentTime">Appointment Time</label>
+      <input type="time" id="appointmentTime" name="appointmentTime" required>
+
+      <label for="budgetRange">Budget Range</label>
+      <input type="number" id="budgetRange" name="budgetRange" required min="500" max="100000" placeholder="500">
+    </fieldset>
+
+    <fieldset>
+      <legend>Message and Agreement</legend>
+
+      <label for="message">Additional Information</label>
+      <textarea id="message" name="message" rows="5" minlength="10" maxlength="500" placeholder="Tell us more about your request"></textarea>
+
+      <label for="terms">
+        <input type="checkbox" id="terms" name="terms" required>
+        I agree to the terms and conditions.
+      </label>
+    </fieldset>
+
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+  </form>
+</body>
+</html>
